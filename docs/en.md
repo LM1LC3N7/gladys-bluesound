@@ -128,3 +128,5 @@ source. **Mute** is shown by Gladys as a button: each press mutes or unmutes.
 The integration only talks to your players, on your local network, without
 any account. The addresses played (notifications, sounds, streams) are
 downloaded by the player itself.
+
+Bluesound and its logo are trademarks of Lenbrook Industries Limited. This integration is unofficial and is not affiliated with, endorsed or sponsored by Lenbrook Industries Limited.

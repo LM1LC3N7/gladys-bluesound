@@ -152,3 +152,4 @@ up to date at the end of every milestone.
   300 scene events/min (a track change is 3-4 states per player).
 - Tests never touch the network: the transport is injected
   (`test/http.test.js` uses loopback servers for the real one).
+- 2026-12-08 — Logo: forbidden; https://www.bluesound.com/policies/terms-of-service section 4: no Trademark of Bluesound or others may be used without prior written permission. Holder 'Lenbrook Industries Limited' read there (and in the footer).

@@ -135,3 +135,5 @@ sourdine.
 L'intégration ne parle qu'à vos lecteurs, sur votre réseau local, sans
 compte. Les adresses jouées (notifications, sons, flux) sont téléchargées
 par le lecteur lui-même.
+
+Bluesound et son logo sont des marques de Lenbrook Industries Limited. Cette intégration est non officielle, sans lien avec Lenbrook Industries Limited ni approuvée par Lenbrook Industries Limited.
